@@ -1,0 +1,28 @@
+/* Colores de identidad corporativa Alke Wallet */
+:root {
+    --primary-color: #0d6efd;
+    /* Azul */
+    --success-color: #198754;
+    /* Verde */
+    --bg-light: #f8f9fa;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+    /* Bordes suaves */
+    border: none;
+}
+
+.navbar {
+    font-weight: 500;
+}
+
+/* Estilo para el historial de transacciones */
+.table-hover tbody tr:hover {
+    background-color: #e9ecef;
+}
